@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+    formalin     0.8378    1.0000    0.9118        93
+       fresh     1.0000    0.8435    0.9151       115
+
+    accuracy                         0.9135       208
+   macro avg     0.9189    0.9217    0.9134       208
+weighted avg     0.9275    0.9135    0.9136       208
